@@ -1,6 +1,6 @@
 {
-  "name": "iTamaPoke",
-  "short_name": "iTamaPoke",
+    "name": "Tamagochi Poke",
+  "short_name": "Tamagochi Poke",
   "description": "A virtual-pet game. Sprites, cries and dex text are never bundled: you load them from your own device.",
   "start_url": "./index.html",
   "scope": "./",
